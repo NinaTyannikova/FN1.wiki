@@ -1,7 +1,7 @@
 # основная страница
 
-## (ссылка) [Основная ссылка страницы https://github.com/NinaTyannikova/FN1/wiki
-пример]
+## [Основная ссылка страницы ] (https://github.com/NinaTyannikova/FN1/wiki
+
 
 - ввв
 - ллл
